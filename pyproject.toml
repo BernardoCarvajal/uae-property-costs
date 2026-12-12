@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uae-property-costs"
+version = "0.1.0"
+description = "Transparent UAE/Dubai property purchase-cost calculations: cash to secure, DLD fee, payment schedules, yields."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Khalid Mahamood" }]
+keywords = ["dubai", "uae", "real-estate", "property", "calculator", "dld"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business :: Financial :: Accounting",
+]
+
+[project.scripts]
+uae-property-costs = "uae_property_costs.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Khalid-mahamood/uae-property-costs"
+
+[tool.setuptools.packages.find]
+where = ["src"]
